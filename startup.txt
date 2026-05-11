@@ -1,0 +1,25 @@
+Startup Instructions
+====================
+
+Local development:
+1. Create a Python virtual environment:
+   python3 -m venv venv
+2. Activate the virtual environment:
+   source venv/bin/activate
+3. Install dependencies:
+   pip install -r requirements.txt
+4. Set your OpenAI API key in .env:
+   OPENAI_API_KEY=your_key_here
+5. Run the application:
+   python app.py
+
+Docker container:
+1. Build the image:
+   docker build -t airesumeanalyzer:latest .
+2. Run the container:
+   docker run -p 8000:8000 airesumeanalyzer:latest
+
+Notes:
+- The web app listens on port 8000.
+- Upload PDF resumes via the web UI at http://localhost:8000/.
+- The app uses OpenAI GPT for resume analysis.
